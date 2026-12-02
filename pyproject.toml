@@ -9,7 +9,7 @@ authors = [
   {name = "Edly"}, {email = "hello@edly.io"},
 ]
 maintainers = [
-  {name = "Abdul Rehman"}, {email = "abdul.rehman02@arbisoft.com"}
+  {name = "Muhammad Umair Naveed Chishti"}, {email = "umair.naveed@arbisoft.com"}
 ]
 description = "A Tutor plugin for object storage in MinIO"
 readme = {file = "README.rst", content-type = "text/x-rst"}
